@@ -1,0 +1,6 @@
+torch
+torchaudio
+yt-dlp
+tqdm
+transformers
+huggingface_hub
